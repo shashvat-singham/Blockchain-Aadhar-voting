@@ -1,4 +1,20 @@
+<div align="center">
+<!-- hero -->
+
 # Aadhaar Voting
+
+**Blockchain-recorded voting that needs no wallet: Aadhaar + OTP in, one ballot on-chain out.**
+
+[![Live demo](https://img.shields.io/badge/Live%20demo-blockchain--aadhar--voting.vercel.app-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://blockchain-aadhar-voting.vercel.app)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white) ![ethers.js](https://img.shields.io/badge/ethers.js-2535A0) ![Hardhat](https://img.shields.io/badge/Hardhat-FFF100) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+<a href="https://blockchain-aadhar-voting.vercel.app"><img src="docs/demo/demo.gif" alt="Aadhaar Voting in action" width="880"></a>
+
+<sub>Recorded on the live site · <a href="docs/demo/demo.mp4">full-quality video (MP4)</a></sub>
+
+<!-- /hero -->
+</div>
 
 A blockchain-recorded voting system that **needs no wallet**. Voters authenticate with
 their Aadhaar number and a one-time code sent to their registered mobile — no MetaMask,
@@ -378,3 +394,7 @@ CI runs the contract tests, the linter, an ABI drift check between the contract 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Tech stack
+
+HTML · CSS · JavaScript · Solidity · ethers.js · Hardhat · Docker · Vercel
